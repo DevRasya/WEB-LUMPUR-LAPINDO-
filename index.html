@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description"
+    content="LUSIDO: informasi sejarah kawasan Lumpur Lapindo di Sidoarjo dan simulasi pemesanan tiket kunjungan.">
+  <title>LUSIDO – Jelajahi Sejarah Sidoarjo</title>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <!-- 1. NAVBAR -->
+  <nav>
+    <a class="logo" href="#home">
+      <span class="logo-dot"></span>
+      <span class="logo-text">LUSIDO</span>
+    </a>
+
+    <ul id="menu">
+      <li><a href="#home">Beranda</a></li>
+      <li><a href="#about">Tentang Sidoarjo</a></li>
+      <li><a href="#history">Sejarah</a></li>
+      <li><a href="#gallery">Galeri</a></li>
+      <li class="mobile-only"><a href="#tickets">Tiket</a></li>
+    </ul>
+
+    <div class="nav-right">
+      <a href="#tickets" class="nav-cta">Pesan Tiket &rarr;</a>
+      <button id="burger" aria-label="Menu" aria-expanded="false" aria-controls="menu">&#9776;</button>
+    </div>
+  </nav>
+
+  <!-- 2. HERO -->
+  <section id="home">
+    <!-- Slideshow Background Otomatis -->
+    <div class="hero-slideshow" aria-hidden="true">
+      <div class="hero-slide active" style="background-image: url('images/lapindo.jpg');"></div>
+      <div class="hero-slide" style="background-image: url('images/panorama-lumpur.jpg');"></div>
+      <div class="hero-slide" style="background-image: url('images/foto-udara.jpg');"></div>
+      <div class="hero-slide" style="background-image: url('images/asap-semburan.jpg');"></div>
+    </div>
+    <div class="hero-overlay" aria-hidden="true"></div>
+
+    <div class="hero-shell">
+      <div class="hero-main">
+        <div class="hero-content">
+          <p class="hero-eyebrow">Kawasan Sejarah &bull; Sejak 2006</p>
+          <h1 class="hero-title">
+            <span>LUMPUR</span>
+            <span>LAPINDO</span>
+          </h1>
+          <p class="hero-location">PORONG, SIDOARJO</p>
+          <p class="hero-desc">Jejak peristiwa geologi dan ketangguhan warga di tepian tanggul raksasa Jawa Timur.</p>
+
+          <div class="hero-indicators" aria-label="Pilih latar hero">
+            <button type="button" class="indicator-item active" data-slide="0">01</button>
+            <button type="button" class="indicator-item" data-slide="1">02</button>
+            <button type="button" class="indicator-item" data-slide="2">03</button>
+            <button type="button" class="indicator-item" data-slide="3">04</button>
+          </div>
+        </div>
+
+        <!-- Kartu Preview Destinasi (Terinspirasi Referensi Editorial) -->
+        <div class="hero-cards" aria-label="Pratinjau panorama kawasan">
+          <button type="button" class="hero-card active" data-slide="0">
+            <img src="images/lapindo.jpg" alt="Pusat Semburan Lumpur Lapindo">
+            <div class="hero-card-meta">
+              <span>01</span>
+              <b>Pusat Semburan</b>
+            </div>
+          </button>
+          <button type="button" class="hero-card" data-slide="1">
+            <img src="images/panorama-lumpur.jpg" alt="Panorama Tanggul Porong">
+            <div class="hero-card-meta">
+              <span>02</span>
+              <b>Tanggul Porong</b>
+            </div>
+          </button>
+          <button type="button" class="hero-card" data-slide="2">
+            <img src="images/foto-udara.jpg" alt="Foto Udara Kawasan Lumpur">
+            <div class="hero-card-meta">
+              <span>03</span>
+              <b>Foto Udara</b>
+            </div>
+          </button>
+          <button type="button" class="hero-card" data-slide="3">
+            <img src="images/asap-semburan.jpg" alt="Kepulan Uap Panas">
+            <div class="hero-card-meta">
+              <span>04</span>
+              <b>Kepulan Uap</b>
+            </div>
+          </button>
+        </div>
+      </div>
+
+      <!-- Strip Sorotan Bawah Hero -->
+      <div class="hero-highlights">
+        <a href="#about" class="hero-hl">
+          <span class="hl-num">01</span>
+          <div>
+            <b>Kota Delta</b>
+            <p>Mengenal latar wilayah, budaya pesisir, dan kerajinan khas Sidoarjo.</p>
+            <span class="hl-link">Jelajahi &rarr;</span>
+          </div>
+        </a>
+        <a href="#history" class="hero-hl">
+          <span class="hl-num">02</span>
+          <div>
+            <b>Sejak 29 Mei 2006</b>
+            <p>Lini masa semburan pertama, dampak warga, hingga kawasan peringatan.</p>
+            <span class="hl-link">Lihat Lini Masa &rarr;</span>
+          </div>
+        </a>
+        <a href="#gallery" class="hero-hl">
+          <span class="hl-num">03</span>
+          <div>
+            <b>Galeri Kawasan</b>
+            <p>Dokumentasi foto udara, tanggul penahan, dan potret wilayah Porong.</p>
+            <span class="hl-link">Buka Galeri &rarr;</span>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. ABOUT -->
+  <section id="about">
+    <div class="grid2">
+      <div>
+        <p class="eyebrow">Tentang daerah</p>
+        <h2>Tentang Sidoarjo</h2>
+        <p>Sidoarjo adalah kabupaten di Jawa Timur yang berbatasan langsung dengan Surabaya. Dikenal sebagai “Kota
+          Delta” karena letaknya di antara aliran Kali Mas dan Kali Porong, daerah ini berkembang sebagai pusat
+          industri, perdagangan, dan tambak.</p>
+        <p>Sidoarjo kaya budaya pesisir dan kerajinan, seperti tas dan sepatu Tanggulangin serta batik khas Jetis.
+          Wisata sejarah dan edukasi, termasuk kawasan Lumpur Lapindo di Porong, menjadi pengingat penting tentang
+          peristiwa yang membentuk wajah daerah ini.</p>
+        <div class="facts">
+          <div><b>Kuliner khas</b>Lontong kupang, petis udang, bandeng asap, kerupuk udang.</div>
+          <div><b>Kerajinan</b>Tas &amp; koper Tanggulangin, batik Jetis.</div>
+          <div><b>Identitas</b>Kota Delta, penyangga ibu kota Jawa Timur.</div>
+          <div><b>Kawasan sejarah</b>Lumpur Lapindo, Porong (sejak 2006).</div>
+        </div>
+      </div>
+      <div class="imgs">
+        <img loading="lazy" src="images/sidoarjo2.jpg" alt="Foto udara kawasan Porong">
+        <img loading="lazy" src="images/sidoarjo1.jpg" alt="Permukiman terdampak">
+        <img loading="lazy" src="images/sidoarjo3.jpg" alt="Rumah di area lumpur">
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. HISTORY (Minimalis 4 Kolom) -->
+  <section id="history">
+    <div class="hist-header">
+      <p class="eyebrow">Lini masa</p>
+      <h2>Sejarah Lumpur Lapindo</h2>
+      <p class="sub">Catatan singkat peristiwa yang mengubah kehidupan warga Porong sejak 2006.</p>
+    </div>
+    <div class="tl">
+      <div class="it">
+        <span class="yr">2006</span>
+        <div><b>Semburan Pertama</b>29 Mei 2006: lumpur panas menyembur di Porong dan mulai menggenangi persawahan serta permukiman.</div>
+      </div>
+      <div class="it">
+        <span class="yr">2006–2007</span>
+        <div><b>Dampak Meluas</b>Beberapa desa terendam, ribuan warga mengungsi, dan jalur transportasi utama terputus.</div>
+      </div>
+      <div class="it">
+        <span class="yr">2007 &rarr;</span>
+        <div><b>Penanganan</b>Tanggul dibangun untuk menampung luapan lumpur disertai proses ganti rugi bagi warga terdampak.</div>
+      </div>
+      <div class="it">
+        <span class="yr">Kini</span>
+        <div><b>Kawasan Peringatan</b>Area tanggul menjadi lanskap sejarah yang dikunjungi untuk edukasi sambil menghormati warga.</div>
+      </div>
+    </div>
+    <div class="note">Mohon berkunjung dengan empati, hormati warga sekitar, dan ikuti arahan petugas setempat.</div>
+  </section>
+
+  <!-- 5. GALLERY (Background Foto Atmosferik) -->
+  <section id="gallery">
+    <div class="gal-header">
+      <p class="eyebrow">Dokumentasi</p>
+      <h2>Galeri Dokumentasi</h2>
+      <p class="sub">Menyusuri jejak visual kawasan Lumpur Lapindo dari berbagai sudut. Geser atau klik kartu untuk memperbesar.</p>
+
+      <!-- Filter Kategori Galeri -->
+      <div class="gal-filters">
+        <button class="filter-btn active" data-filter="all">Semua Foto</button>
+        <button class="filter-btn" data-filter="lanskap">Lanskap &amp; Tanggul</button>
+        <button class="filter-btn" data-filter="desa">Jejak Permukiman</button>
+        <button class="filter-btn" data-filter="evakuasi">Sejarah &amp; Evakuasi</button>
+      </div>
+    </div>
+
+    <!-- Carousel Galeri Model Kartu Bertumpuk -->
+    <div class="gal-stage" id="galStage">
+      <div class="gal-card" data-cat="lanskap"><img loading="lazy" src="images/panorama-lumpur.jpg" alt="Panorama kawasan lumpur"><span>Panorama kawasan lumpur</span></div>
+      <div class="gal-card" data-cat="lanskap"><img loading="lazy" src="images/foto-udara.jpg" alt="Foto udara tanggul dan permukiman"><span>Foto udara tanggul dan permukiman</span></div>
+      <div class="gal-card" data-cat="desa"><img loading="lazy" src="images/desa-terdampak.jpg" alt="Desa terdampak luapan"><span>Desa terdampak luapan</span></div>
+      <div class="gal-card" data-cat="lanskap"><img loading="lazy" src="images/asap-semburan.jpg" alt="Asap putih dari area semburan"><span>Asap putih dari area semburan</span></div>
+      <div class="gal-card" data-cat="evakuasi"><img loading="lazy" src="images/evakuasi.jpg" alt="Dokumentasi evakuasi warga"><span>Dokumentasi evakuasi warga</span></div>
+      <div class="gal-card" data-cat="lanskap"><img loading="lazy" src="images/patung-lumpur.jpg" alt="Patung di atas hamparan lumpur kering"><span>Patung di atas hamparan lumpur kering</span></div>
+      <div class="gal-card" data-cat="desa"><img loading="lazy" src="images/rumah-tanggul.jpg" alt="Rumah di tepi tanggul penahan"><span>Rumah di tepi tanggul penahan</span></div>
+      <div class="gal-card" data-cat="desa"><img loading="lazy" src="images/sidoarjo1.jpg" alt="Permukiman di sekitar Porong"><span>Permukiman di sekitar Porong</span></div>
+      <div class="gal-card" data-cat="evakuasi"><img loading="lazy" src="images/lapindo.jpg" alt="Kawasan semburan Lapindo"><span>Kawasan semburan utama</span></div>
+      <div class="gal-card" data-cat="evakuasi"><img loading="lazy" src="images/sidoarjo3.jpg" alt="Aktivitas warga di sekitar tanggul"><span>Aktivitas warga di sekitar tanggul</span></div>
+    </div>
+
+    <!-- Tombol Navigasi Geser Kiri & Kanan -->
+    <div class="gal-nav">
+      <button type="button" class="gal-arrow" id="galPrev" aria-label="Foto sebelumnya">&larr;</button>
+      <button type="button" class="gal-arrow" id="galNext" aria-label="Foto berikutnya">&rarr;</button>
+    </div>
+  </section>
+  <div id="lb"><span class="x">×</span><img alt="Pratinjau"></div>
+
+  <!-- 7. TICKETS -->
+  <section id="tickets">
+    <p class="eyebrow">Pemesanan</p>
+    <h2>Pemesanan Tiket Kunjungan</h2>
+    <p class="sub">Simulasi untuk demonstrasi. Tidak ada tiket nyata maupun pembayaran yang diproses. Harga contoh dapat
+      diubah.</p>
+    <div class="tk" id="tk">
+      <label class="opt sel"><input type="radio" name="cat" value="Reguler" checked class="sr">
+        <h3>Reguler</h3>Rp <input type="number" class="price" min="0" step="1000" value="25000">
+      </label>
+      <label class="opt"><input type="radio" name="cat" value="Rombongan" class="sr">
+        <h3>Rombongan</h3>Rp <input type="number" class="price" min="0" step="1000" value="20000"> /orang<br><small>min.
+          10 orang</small>
+      </label>
+      <label class="opt"><input type="radio" name="cat" value="Pelajar" class="sr">
+        <h3>Pelajar</h3>Rp <input type="number" class="price" min="0" step="1000" value="15000">
+      </label>
+    </div>
+    <form id="bf" novalidate>
+      <div class="f"><label>Nama lengkap</label><input id="nm" placeholder="Masukkan nama Anda"><span class="em"></span>
+      </div>
+      <div class="f"><label>Nomor telepon</label><input id="ph" placeholder="081234567890"><span class="em"></span>
+      </div>
+      <div class="f"><label>Email</label><input id="em" type="email" placeholder="nama@email.com"><span
+          class="em"></span></div>
+      <div class="f"><label>Tanggal kunjungan</label><input id="dt" type="date"><span class="em"></span></div>
+      <div class="f"><label>Jumlah pengunjung</label><input id="qty" type="number" min="1" value="1"><span
+          class="em"></span></div>
+      <div class="f"><label>Metode pembayaran (simulasi)</label><select id="pay">
+          <option value="">Pilih metode…</option>
+          <option>Transfer Bank</option>
+          <option>E-Wallet</option>
+          <option>QRIS</option>
+        </select><span class="em"></span></div>
+      <div class="f full">Total <span class="total" id="tot">Rp 25.000</span></div>
+      <div class="f full"><button class="btn" type="submit">Lihat Ringkasan Pesanan</button></div>
+    </form>
+  </section>
+  <div id="modal"><span class="x">×</span>
+    <div class="box"></div>
+  </div>
+
+  <!-- 8. FOOTER -->
+  <footer>
+    <div class="logo">LUSIDO</div>
+    <p>Jelajahi Sidoarjo – Kawasan Sejarah Lumpur Lapindo<br>Wisata edukasi dan sejarah dengan rasa hormat kepada
+      seluruh warga terdampak.</p>
+    <p><a href="#about">Tentang</a><a href="#history">Sejarah</a><a href="#gallery">Galeri</a><a
+        href="#tickets">Tiket</a></p>
+    <p>© 2026 LUSIDO. Proyek demonstrasi; sistem tiket hanya simulasi.</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+
+</html>
